@@ -232,8 +232,10 @@ cd pinyougou-parent
 # 创建数据库
 mysql -u root -p -e "CREATE DATABASE pinyougoudb DEFAULT CHARACTER SET utf8"
 
-# 导入数据
-mysql -u root -p pinyougoudb < docs/pinyougoudb-v1.3.sql
+# 导入数据（建库脚本含初始数据、约 1.3 MB，不随仓库分发）
+# 本机备份：D:\MyCode\_backup\pinyougou-parent\pinyougoudb-v1.3.sql
+# 没有备份时从课程原始资料取同名文件，把下面路径换成脚本实际位置
+mysql -u root -p pinyougoudb < /path/to/pinyougoudb-v1.3.sql
 ```
 
 **第三步：编译项目**

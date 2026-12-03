@@ -844,7 +844,7 @@ img{max-width:100%;height:auto;display:block}
       <ol class="steps">
         <li class="step">
           <h3>第一步：中间件与数据库</h3>
-          <p>Redis、MySQL、Solr、ActiveMQ 四个先起。建库 <code>pinyougoudb</code>，再把 23 张表导入，商品与分类的初始数据都在脚本里。</p>
+          <p>Redis、MySQL、Solr、ActiveMQ 四个先起。建库 <code>pinyougoudb</code>，再把 23 张表导入。建库脚本含商品与分类的初始数据，体积约 1.3 MB，不随仓库分发，需要时从课程原始资料取同名文件。</p>
         </li>
         <li class="step">
           <h3>第二步：编译并起 Service 层</h3>
@@ -867,7 +867,7 @@ img{max-width:100%;height:auto;display:block}
             <span class="badge">Solr 4.10+</span>
             <span class="badge">ActiveMQ 5.11+</span>
           </div>
-          <p class="stack-note">建表与初始数据在仓库 <code>docs/pinyougoudb-v1.3.sql</code>，环境细节见 <code>docs/环境搭建指南.md</code>。</p>
+          <p class="stack-note">建表与初始数据在 <code>pinyougoudb-v1.3.sql</code>，脚本不随仓库分发；环境细节见 <code>docs/环境搭建指南.md</code>。</p>
         </aside>
         <aside class="env-card">
           <h3>端口与产物</h3>
@@ -889,7 +889,7 @@ img{max-width:100%;height:auto;display:block}
         <span class="sr-only" id="copyStatus" role="status" aria-live="polite"></span>
       </div>
       <pre><code id="quickstartCode">mysql -u root -p -e "CREATE DATABASE pinyougoudb DEFAULT CHARACTER SET utf8"
-mysql -u root -p pinyougoudb &lt; docs/pinyougoudb-v1.3.sql
+mysql -u root -p pinyougoudb &lt; pinyougoudb-v1.3.sql
 mvn clean install -DskipTests</code></pre>
     </div>
 
@@ -936,7 +936,7 @@ mvn clean install -DskipTests</code></pre>
       </details>
       <details>
         <summary>数据表有多少张</summary>
-        <p>23 张，脚本在 <code>docs/pinyougoudb-v1.3.sql</code>。商品相关 8 张、订单 4 张，其余是用户、地址、地区、内容和秒杀。表结构说明在 <code>docs/数据库设计说明.md</code>。</p>
+        <p>23 张，脚本在 <code>pinyougoudb-v1.3.sql</code>，不随仓库分发。商品相关 8 张、订单 4 张，其余是用户、地址、地区、内容和秒杀。表结构说明在 <code>docs/数据库设计说明.md</code>。</p>
       </details>
     </div>
     </div>
