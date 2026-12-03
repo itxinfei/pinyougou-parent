@@ -11,6 +11,14 @@
 </p>
 
 <p align="center">
+  <a href="https://itxinfei.github.io/pinyougou-parent/">GitHub Pages 官网</a> ·
+  <a href="https://itxinfei-pinyougou-parent.pages.dev/pinyougou-parent/">Cloudflare Pages 官网</a>
+  <br>
+  <a href="https://itxinfei.github.io/pinyougou-parent/demo/admin/">GitHub 在线演示</a> ·
+  <a href="https://itxinfei-pinyougou-parent.pages.dev/pinyougou-parent/demo/admin/">Cloudflare 在线演示</a>
+</p>
+
+<p align="center">
   <a href="https://gitee.com/itxinfei/pinyougou-parent/stargazers">
     <img src="https://gitee.com/itxinfei/pinyougou-parent/badge/star.svg?theme=dark" alt="star">
   </a>
