@@ -10,7 +10,7 @@
 
 | 文档 | 说明 | 适合人群 |
 |------|------|---------|
-| [项目总览与快速开始](../README.md) | 项目总览、快速开始 | 所有人 |
+| [项目总览与快速开始](https://github.com/itxinfei/pinyougou-parent/blob/master/README.md) | 项目总览、快速开始 | 所有人 |
 | [环境搭建指南.md](环境搭建指南.md) | 详细的环境配置步骤 | 初次接触项目的开发者 |
 | [数据库设计说明.md](数据库设计说明.md) | 数据库表结构详解 | 需要理解数据模型的开发者 |
 
@@ -30,8 +30,8 @@
 
 | 文档 | 说明 |
 |------|------|
-| [pinyougoudb-v1.3.sql](pinyougoudb-v1.3.sql) | 完整数据库脚本（23 张表） |
-| [品优购项目全面检查报告.md](../品优购项目全面检查报告.md) | 代码质量审查报告 |
+| pinyougoudb-v1.3.sql | 完整数据库脚本（23 张表，含初始数据，不随仓库分发，本机另存） |
+| 品优购项目全面检查报告.md | 代码质量审查报告（仓库根目录） |
 
 ---
 
@@ -119,6 +119,6 @@
 ---
 
 <div align="center">
-  <p>📖 <a href="../README.md">返回项目首页</a></p>
+  <p>📖 <a href="https://github.com/itxinfei/pinyougou-parent/blob/master/README.md">返回项目首页</a></p>
   <p>Made with ❤️ by <a href="https://gitee.com/itxinfei">心飞为你飞</a></p>
 </div>
